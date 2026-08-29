@@ -57,7 +57,7 @@ Si tienes alguna sugerencia o mejora para alguno de mis proyectos, no dudes en a
 
 Puedes encontrarme en las siguientes redes sociales:
 
-- [LinkedIn](https://www.linkedin.com/in/legodev/)
+- [LinkedIn](https://www.linkedin.com/)
 - [Correo electrónico](mailto:gonzalezleonardo283@gmail.com)
 
 ¡No dudes en contactarme si quieres charlar sobre proyectos interesantes o simplemente saludar!
