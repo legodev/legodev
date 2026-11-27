@@ -1,14 +1,14 @@
-# ¡Buenas! 👍
+# ¡Bienvenidos! 
 
 ¡Bienvenido/a a mi perfil de GitHub!
 
-## Sobre mí 🧉
+## Sobre mí 
 
 Soy **Leonardo Gonzalez**. Frontend Developer oriundo de Uruguay ![Bandera de Uruguay](./logo/uruguay.png). Autodidacta y loco por la tecnología. 
 
 ---
 
-## Proyectos destacados 💼
+## Proyectos destacados 
 
 Aquí encontrarás algunos de mis proyectos más destacados:
 
@@ -17,7 +17,7 @@ Aquí encontrarás algunos de mis proyectos más destacados:
 
 ![primer-banner](./image/javascript-banner.png)
 
-## Habilidades 🧠 
+## Habilidades 
 
 * **HTML5**
 * **CSS3**
@@ -49,7 +49,7 @@ Aquí encontrarás algunos de mis proyectos más destacados:
 
 --- 
 
-## Colaboración y contribución 🤝
+## Colaboración y contribución 
 
 Si tienes alguna sugerencia o mejora para alguno de mis proyectos, no dudes en abrir un **"issue"** o enviar un **"pull request"**. Estaría más que agradecido si te tomas el tiempo de hacerlo para así poder seguir creciendo.
 
