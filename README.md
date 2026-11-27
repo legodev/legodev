@@ -12,8 +12,8 @@ Soy **Leonardo Gonzalez**. Frontend Developer oriundo de Uruguay ![Bandera de Ur
 
 Aquí encontrarás algunos de mis proyectos más destacados:
 
-- [Weather App](https://weather-app-lg.netlify.app/) - Aplicación de pronóstico del clima creada en React.js.
-- [Proyecto sin terminar](enlace_al_repositorio) - Una breve descripción del proyecto.
+- [Gestor](enlace_al_repositorio) - Aplicación web para pacientes y funcionarios del Hospital de Clínicas, que reemplaza guías e indicaciones en papel por documentos digitales, consultables desde el celular con un código QR, e incluye una encuesta de satisfacción.
+- [Weather App](https://weather-app-lg.netlify.app/) - Aplicación web de pronóstico del clima creada en React.js.
 
 ![primer-banner](./image/javascript-banner.png)
 
