@@ -53,7 +53,7 @@ Aquí encontrarás algunos de mis proyectos más destacados:
 
 Si tienes alguna sugerencia o mejora para alguno de mis proyectos, no dudes en abrir un **"issue"** o enviar un **"pull request"**. Estaría más que agradecido si te tomas el tiempo de hacerlo para así poder seguir creciendo.
 
-## Contacto 📫
+## Contacto 
 
 Puedes encontrarme en las siguientes redes sociales:
 
@@ -64,4 +64,4 @@ Puedes encontrarme en las siguientes redes sociales:
 
 
 
-¡Gracias por visitar mi perfil! Espero que encuentres algo interesante en mis repositorios. ¡No olvides seguirme para estar al tanto de mis últimas actualizaciones! 😉 🌟
+¡Gracias por visitar mi perfil! Espero que encuentres algo interesante en mis repositorios. ¡No olvides seguirme para estar al tanto de mis últimas actualizaciones! 
